@@ -2,7 +2,7 @@
 
 **Estudante de Ciência da Computação** | Entusiasta de Segurança da Informação e Redes
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Brenno%20RF-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/brenno-rf)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Brenno%20RF-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/brenno-rf-62793540b/)
 [![GitHub](https://img.shields.io/badge/GitHub-Fitib8-black?style=flat&logo=github)](https://github.com/Fitib8)
 
 ---
@@ -56,7 +56,7 @@ Sou estudante de Ciência da Computação com interesse em segurança da informa
 
 ## 📬 Contato
 
-- 💼 LinkedIn: [Brenno RF](https://www.linkedin.com/in/brenno-rf)
+- 💼 LinkedIn: [Brenno RF](https://www.linkedin.com/in/brenno-rf-62793540b/)
 - 🐙 GitHub: [Fitib8](https://github.com/Fitib8)
 
 ---
